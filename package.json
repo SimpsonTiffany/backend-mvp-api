@@ -1,0 +1,35 @@
+{
+  "name": "backend-mvp-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SimpsonTiffany/backend-mvp-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SimpsonTiffany/backend-mvp-api/issues"
+  },
+  "homepage": "https://github.com/SimpsonTiffany/backend-mvp-api#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest",
+    "db:init": "node database/init.js",
+    "db:seed": "node database/seed.js"
+  }
+}
